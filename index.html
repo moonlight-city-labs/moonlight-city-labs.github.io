@@ -1,0 +1,146 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moonlight City Labs</title>
+<meta name="description" content="Moonlight City Labs: laboratorio de audio independiente. Plugins propios, lanzamientos y herramientas gratuitas para producir música electrónica.">
+<meta name="theme-color" content="#0a0a0a">
+<!-- Al publicar: si la dirección final del sitio no es esta, cámbiala aquí y en og:url / og:image -->
+<link rel="canonical" href="https://moonlight-city-labs.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moonlight City Labs">
+<meta property="og:title" content="Moonlight City Labs">
+<meta property="og:description" content="Laboratorio de audio independiente: plugins propios, lanzamientos y herramientas gratuitas para producir música electrónica.">
+<meta property="og:url" content="https://moonlight-city-labs.github.io/">
+<meta property="og:image" content="https://moonlight-city-labs.github.io/assets/img/og-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Onest:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="noise" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a class="brand" href="#top">
+    <span class="brand-mark" aria-hidden="true"></span>
+    Moonlight City <em>Labs</em>
+  </a>
+  <nav class="site-nav">
+    <a href="#top" class="is-current">Inicio</a>
+    <a href="lanzamientos.html">Lanzamientos</a>
+    <div class="nav-item">
+      <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">Plugins</button>
+      <div class="nav-dropdown">
+        <a href="plugins.html?tipo=generadores">Generadores</a>
+        <a href="plugins.html?tipo=efectos">Efectos</a>
+      </div>
+    </div>
+    <a href="samples.html">Samples</a>
+    <a href="artistas.html">Artistas</a>
+    <a href="aprende.html">Aprende</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <p class="eyebrow">Laboratorio de audio independiente</p>
+    <h1>Herramientas propias<br>para producir<br><span>música electrónica</span></h1>
+    <p class="hero-copy">Moonlight City Labs diseña y construye su propio instrumental: plugins como INPR-04, presets y sample packs, junto a los productores que colaboran con nosotros.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="vst.html">Conocer INPR-04</a>
+      <a class="btn btn-ghost" id="hero-lz" href="lanzamientos.html">Ver lanzamientos</a>
+    </div>
+  </section>
+
+  <!-- ANUNCIOS DE LANZAMIENTOS: se arman solos con js/anuncios.js a partir de
+       datos/lanzamientos.js. Cada lanzamiento tiene su propia tarjeta, así que
+       uno nunca tapa a otro. Si no hay nada que anunciar, la sección no aparece. -->
+  <section class="home-anuncios" id="anuncios" hidden>
+    <div class="section-head">
+      <p class="eyebrow" id="anuncios-eyebrow">Lanzamientos</p>
+      <h2 id="anuncios-titulo">Lo próximo y lo más reciente</h2>
+    </div>
+    <div id="anuncios-lista"></div>
+    <p class="anuncios-mas"><a href="lanzamientos.html" id="anuncios-mas" hidden>Ver todos los lanzamientos →</a></p>
+  </section>
+
+  <section class="free" id="products">
+    <div class="section-head">
+      <p class="eyebrow">Gratis</p>
+      <h2>Lo que construimos</h2>
+      <p class="section-copy">Herramientas propias, sin costo, para cualquiera que esté produciendo música electrónica. Los archivos viven en GitHub Releases de este mismo repositorio: rápidos, estables y sin límite de descargas.</p>
+    </div>
+
+    <div class="free-grid">
+      <article class="free-card">
+        <p class="tag tag-free">Plugin</p>
+        <h3>INPR-04</h3>
+        <p>Sintetizador polifónico de 4 capas, VST3 y Standalone — con filtro de voz, delay, reverb y una ruta de modulación completa.</p>
+        <a class="btn btn-outline" href="vst.html">Ver a detalle →</a>
+      </article>
+      <article class="free-card">
+        <p class="tag tag-free">Samples · Próximamente</p>
+        <h3>Sample packs</h3>
+        <p>Loops, one-shots y texturas propias, también gratis. Todavía en preparación.</p>
+        <a class="btn btn-outline" href="samples.html">Ver más →</a>
+      </article>
+    </div>
+
+    <!-- APOYO VOLUNTARIO: solo aparece si pones tu enlace en datos/redes.js (campo "donar") -->
+    <aside class="donar" data-donar>
+      <div>
+        <p class="eyebrow">Apoyo voluntario</p>
+        <p class="donar-texto" data-donar-texto></p>
+      </div>
+      <a class="btn btn-primary" data-donar-enlace href="#">Apoyar el proyecto</a>
+    </aside>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <p class="eyebrow">Resumen</p>
+      <h2>Más del laboratorio</h2>
+      <p class="section-copy">Formación y contacto ya tienen su propia página — aquí solo el resumen.</p>
+    </div>
+    <a class="page-teaser" href="aprende.html">
+      <span class="page-teaser-copy">
+        <span class="tag tag-free">Aprende · Próximamente</span>
+        <span class="page-teaser-title">Masterclasses, cursos y feedback técnico — en preparación</span>
+      </span>
+      <span class="page-teaser-cta">Ver más →</span>
+    </a>
+    <a class="page-teaser" href="contacto.html">
+      <span class="page-teaser-copy">
+        <span class="tag tag-free">Contacto</span>
+        <span class="page-teaser-title">¿Tienes algo que contarnos? Escríbenos directo</span>
+      </span>
+      <span class="page-teaser-cta">Ir a contacto →</span>
+    </a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Moonlight City Labs</span>
+  <div class="footer-links" data-redes></div>
+</footer>
+
+<script src="datos/redes.js"></script>
+<script src="js/script.js"></script>
+<script src="datos/lanzamientos.js"></script>
+<script src="js/anuncios.js"></script>
+</body>
+</html>
+
+</body></html>

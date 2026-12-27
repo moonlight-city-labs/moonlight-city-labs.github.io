@@ -1,0 +1,45 @@
+/* Catálogo de plugins (plugins.html) */
+.plug-tools{ display: grid; gap: 16px; margin-top: 28px; }
+.plug-row{ display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.plug-search{
+  flex: 1 1 260px; min-width: 0; font: inherit; color: var(--fg);
+  background: var(--surface); border: 1px solid var(--border); border-radius: 999px;
+  padding: 12px 18px;
+}
+.plug-search:focus{ outline: 2px solid var(--accent-text); outline-offset: 2px; }
+.plug-seg{ display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+.plug-seg button{
+  font: inherit; font-size: .88rem; color: var(--fg-dim); background: transparent;
+  border: 0; padding: 10px 16px; cursor: pointer;
+}
+.plug-seg button[aria-pressed="true"]{ color: var(--bg); background: var(--accent-text); font-weight: 600; }
+.plug-select{
+  font: inherit; font-size: .88rem; color: var(--fg); background: var(--surface);
+  border: 1px solid var(--border); border-radius: 999px; padding: 10px 14px; max-width: 100%;
+}
+.plug-check{ display: inline-flex; gap: 8px; align-items: center; font-size: .88rem; color: var(--fg-dim); cursor: pointer; }
+.plug-chips{ display: flex; flex-wrap: wrap; gap: 8px; }
+.plug-chip{
+  font: inherit; font-family: var(--font-mono); font-size: .72rem; letter-spacing: .06em;
+  color: var(--fg-dim); background: transparent; border: 1px solid var(--border);
+  border-radius: 999px; padding: 6px 12px; cursor: pointer;
+}
+.plug-chip[aria-pressed="true"]{ color: var(--accent-text); border-color: var(--accent-text); }
+.plug-reset{ font: inherit; font-size: .85rem; color: var(--fg-dim); background: none; border: 0; text-decoration: underline; cursor: pointer; padding: 6px; }
+.plug-count{ color: var(--fg-dim); font-size: .85rem; margin-top: 22px; }
+.plug-grid{ display: grid; gap: 22px; margin-top: 14px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.plug-card{ display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); overflow: hidden; min-width: 0; }
+.plug-media{ position: relative; display: block; aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
+.plug-media img{ width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+.plug-media::after{ content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.82), rgba(0,0,0,0) 62%); }
+.plug-media:hover img, .plug-media:focus-visible img{ transform: scale(1.04); }
+.plug-media:focus-visible{ outline: 2px solid var(--accent-text); outline-offset: -2px; }
+.plug-name{ position: absolute; z-index: 1; left: 18px; right: 18px; bottom: 14px; font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; color: #fff; }
+.plug-body{ display: flex; flex-direction: column; gap: 10px; padding: 18px 20px 20px; }
+.plug-meta{ display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.plug-body p{ color: var(--fg-dim); font-size: .92rem; }
+.plug-artist{ font-size: .8rem; color: var(--fg-dim); }
+.plug-empty{ border: 1px dashed var(--border); border-radius: 14px; padding: 40px 22px; text-align: center; color: var(--fg-dim); margin-top: 14px; }
+.plug-empty[hidden]{ display: none; }
+.section-head h1{ font-size: clamp(1.8rem, 4vw, 2.6rem); margin-top: 10px; }
+.plug-soon{ font-family: var(--font-mono); font-size: .78rem; color: var(--accent-text); }

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aprende — Moonlight City Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Onest:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="noise" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    Moonlight City <em>Labs</em>
+  </a>
+  <nav class="site-nav">
+    <a href="index.html">Inicio</a>
+    <a href="lanzamientos.html">Lanzamientos</a>
+    <div class="nav-item">
+      <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">Plugins</button>
+      <div class="nav-dropdown">
+        <a href="plugins.html?tipo=generadores">Generadores</a>
+        <a href="plugins.html?tipo=efectos">Efectos</a>
+      </div>
+    </div>
+    <a href="samples.html">Samples</a>
+    <a href="artistas.html">Artistas</a>
+    <a href="aprende.html" class="is-current">Aprende</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <!-- ============================================================
+       HERO — a propósito simple, sin tarjetas de cursos inventados:
+       todavía no hay un curso o masterclass agendada de verdad
+       (mismo criterio ya usado en plugins.html y en la pestaña
+       Colaboradores de samples.html).
+       ============================================================ -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <p class="eyebrow">Formación</p>
+    <h1>Masterclasses y<br>feedback técnico<br><span>para producir mejor</span></h1>
+    <p class="hero-copy">Sesiones sobre síntesis, mezcla y diseño sonoro, más revisión directa de tus producciones — para quien ya produce y quiere afinar su técnica.</p>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <p class="eyebrow">Próximamente</p>
+      <h2>Aún no hay sesiones agendadas</h2>
+      <p class="section-copy">Masterclasses, cursos y revisión de tracks — todavía en preparación.</p>
+    </div>
+    <div class="empty-state">
+      <p>Próximamente.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Moonlight City Labs</span>
+  <div class="footer-links" data-redes></div>
+</footer>
+
+<script src="datos/redes.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

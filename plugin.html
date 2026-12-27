@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plugin — Moonlight City Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Onest:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/lanzamientos.css">
+<link rel="stylesheet" href="css/vst.css">
+<link rel="stylesheet" href="css/plugin.css">
+</head>
+<body>
+
+<div class="noise" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    Moonlight City <em>Labs</em>
+  </a>
+  <nav class="site-nav">
+    <a href="index.html">Inicio</a>
+    <a href="lanzamientos.html">Lanzamientos</a>
+    <div class="nav-item is-current">
+      <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">Plugins</button>
+      <div class="nav-dropdown">
+        <a href="plugins.html?tipo=generadores">Generadores</a>
+        <a href="plugins.html?tipo=efectos">Efectos</a>
+      </div>
+    </div>
+    <a href="samples.html">Samples</a>
+    <a href="artistas.html">Artistas</a>
+    <a href="aprende.html">Aprende</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+  <div id="pz"></div>
+  <aside class="donar" data-donar>
+    <div>
+      <p class="eyebrow">Apoyo voluntario</p>
+      <p class="donar-texto" data-donar-texto></p>
+    </div>
+    <a class="btn btn-outline" data-donar-enlace href="#">Apoyar el proyecto</a>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Moonlight City Labs</span>
+  <div class="footer-links" data-redes></div>
+</footer>
+
+<script src="datos/redes.js"></script>
+<script src="js/script.js"></script>
+<script src="datos/plugins.js"></script>
+<script src="datos/paletas.js"></script>
+<script src="js/tema.js"></script>
+<script src="js/plugin.js"></script>
+</body>
+</html>

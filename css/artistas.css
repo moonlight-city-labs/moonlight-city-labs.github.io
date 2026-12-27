@@ -1,0 +1,159 @@
+/* =====================================================================
+   Moonlight City Labs — vitrina de artistas
+   A propósito es un lenguaje visual distinto al de colaboradores.css:
+   sin tarjetas con borde ni botones de acción — un muro limpio de
+   mosaicos cuadrados, como una pared de reconocimiento, no un
+   formulario de colaboración.
+   ===================================================================== */
+
+.artists-wall{ padding-top: 8px; }
+
+.artist-grid{
+  display: grid; gap: 22px;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+}
+
+.artist-tile{
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  text-align: center; min-width: 0; padding: 6px;
+  border-radius: 14px;
+  transition: transform .2s ease;
+}
+a.artist-tile{ cursor: pointer; }
+a.artist-tile:hover{ transform: translateY(-3px); }
+a.artist-tile:hover .artist-name{ color: var(--accent-text); }
+
+/* Mosaico cuadrado con degradado por tono (--hue) mientras no hay
+   foto real. Para poner una foto: quita <span class="artist-initials">
+   y pon style="background-image:url(...)" en .artist-avatar — el
+   tamaño y la forma ya quedan listos. */
+.artist-avatar{
+  width: 100%; aspect-ratio: 1; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  background:
+    radial-gradient(circle at 32% 28%, hsl(var(--hue) 58% 64%), hsl(calc(var(--hue) + 25) 45% 20%) 78%);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.08);
+}
+.artist-initials{
+  font-family: var(--font-display); font-weight: 700; font-size: 1.8rem;
+  color: rgba(10,10,10,.72);
+}
+.artist-name{
+  margin-top: 10px; font-family: var(--font-display); font-weight: 700;
+  font-size: 1rem; transition: color .15s ease;
+}
+.artist-role{ color: var(--fg-dim); font-size: .82rem; }
+
+@media (max-width: 480px){
+  .artist-grid{ grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 16px; }
+}
+
+/* Foto real del artista en el mosaico (si no hay, se queda el degradado con iniciales) */
+.artist-avatar.has-photo{ background-size: cover; background-position: center; }
+.artist-avatar.has-photo .artist-initials{ display: none; }
+.artist-name{ overflow-wrap: anywhere; }
+
+/* =====================================================================
+   Página de un artista (artista.html)
+   Mismo recurso que el encabezado de INPR-04: foto al fondo con un
+   fundido para que el texto se lea bien.
+   ===================================================================== */
+.artist-hero{
+  position: relative;
+  margin-inline: calc(var(--gutter) * -1);
+  padding: 120px var(--gutter) 72px;
+  overflow: hidden;
+  min-height: 560px;
+  display: flex; align-items: flex-end;
+}
+.artist-hero-bg{
+  position: absolute; inset: 0; z-index: -2;
+  background:
+    radial-gradient(circle at 70% 25%, hsl(var(--hue, 160) 50% 38%), hsl(calc(var(--hue, 160) + 25) 45% 12%) 75%);
+  background-size: cover; background-position: center 25%; background-repeat: no-repeat;
+}
+.artist-hero.has-photo .artist-hero-bg{ filter: saturate(1.05) brightness(.9); }
+.artist-hero-fade{
+  position: absolute; inset: 0; z-index: -1;
+  background:
+    linear-gradient(0deg, var(--bg) 2%, color-mix(in srgb, var(--bg) 75%, transparent) 28%, color-mix(in srgb, var(--bg) 35%, transparent) 55%, color-mix(in srgb, var(--bg) 55%, transparent) 100%),
+    linear-gradient(100deg, color-mix(in srgb, var(--bg) 70%, transparent) 0%, color-mix(in srgb, var(--bg) 15%, transparent) 60%);
+}
+.artist-hero-copy{ position: relative; max-width: 640px; }
+/* Barra superior: botón de volver bien visible + anterior / siguiente */
+.artist-topbar{
+  position: absolute; z-index: 2; top: 92px; left: var(--gutter); right: var(--gutter);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+}
+.artist-back{
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 18px; border-radius: 999px;
+  font-weight: 600; font-size: .95rem; color: var(--fg);
+  background: color-mix(in srgb, var(--bg) 62%, transparent);
+  border: 1px solid color-mix(in srgb, var(--fg) 28%, transparent);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  transition: background .2s, border-color .2s, color .2s, transform .2s;
+}
+.artist-back:hover, .artist-back:focus-visible{ color: var(--accent-text); border-color: var(--accent-text); transform: translateX(-2px); }
+.artist-pager{ display: inline-flex; align-items: center; gap: 8px; }
+.artist-pager[hidden], .artist-side[hidden]{ display: none; }
+.artist-count{ min-width: 3.2em; text-align: center; font-size: .85rem; color: var(--fg); }
+.artist-step{
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border-radius: 50%; color: var(--fg);
+  background: color-mix(in srgb, var(--bg) 62%, transparent);
+  border: 1px solid color-mix(in srgb, var(--fg) 28%, transparent);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  transition: background .2s, border-color .2s, color .2s, transform .2s;
+}
+.artist-step:hover, .artist-step:focus-visible{ color: var(--accent-text); border-color: var(--accent-text); }
+.artist-step-prev:hover{ transform: translateX(-2px); }
+.artist-step-next:hover{ transform: translateX(2px); }
+/* flechas grandes a los lados, solo en pantallas anchas */
+.artist-side{ display: none; }
+@media (min-width: 1100px){
+  .artist-side{
+    display: block; position: absolute; z-index: 2; inset: 0; pointer-events: none;
+  }
+  .artist-side .artist-step{
+    position: absolute; top: 50%; margin-top: -28px; width: 56px; height: 56px; pointer-events: auto;
+  }
+  .artist-side .artist-step-prev{ left: calc(var(--gutter) * 0.6); }
+  .artist-side .artist-step-next{ right: calc(var(--gutter) * 0.6); }
+  .artist-pager .artist-step{ display: none; }
+}
+.artist-hero{ padding-top: 170px; }
+@media (min-width: 1100px){
+  .artist-hero-copy{ margin-left: 72px; }
+  .artist-topbar{ left: calc(var(--gutter) + 72px); right: calc(var(--gutter) + 72px); }
+}
+@media (max-width: 480px){
+  .artist-topbar{ top: 80px; flex-wrap: nowrap; }
+  .artist-back{ padding: 9px 15px; font-size: .9rem; }
+  .artist-back-long{ display: none; }
+  .artist-step{ width: 40px; height: 40px; }
+  .artist-pager{ gap: 4px; }
+  .artist-count{ min-width: 2.8em; font-size: .8rem; }
+}
+.artist-hero h1{
+  font-size: clamp(2.4rem, 9vw, 4.4rem); letter-spacing: -.01em; text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.artist-genres{ margin-top: 10px; font-size: .9rem; color: var(--accent-text); }
+.artist-bio{ margin-top: 20px; display: grid; gap: 12px; color: var(--fg); font-size: 1.02rem; line-height: 1.6; }
+.artist-bio p{ margin: 0; text-shadow: 0 1px 14px color-mix(in srgb, var(--bg) 80%, transparent); }
+.artist-hero .hero-actions:empty{ display: none; }
+.artist-hero .hero-actions{ margin-top: 26px; }
+@media (max-width: 480px){ .artist-hero{ padding-top: 150px; min-height: 480px; } }
+
+/* ---------- plugins del artista: píldora compacta con miniatura ---------- */
+.artist-plugins{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.artist-plugin{
+  display: inline-flex; align-items: center; gap: .5em; width: fit-content;
+  padding: .3em .85em .3em .35em; border: 1px solid var(--border); border-radius: 999px;
+  background: color-mix(in srgb, var(--bg) 55%, transparent);
+  color: var(--fg); font-size: .88rem; line-height: 1.2; text-decoration: none;
+  transition: border-color .2s ease, background-color .2s ease, transform .2s ease;
+}
+.artist-plugin img{ height: 1.2em; width: auto; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 3px; flex: none; display: block; }
+.artist-plugin:hover, .artist-plugin:focus-visible{ border-color: var(--accent-text); background: color-mix(in srgb, var(--accent-text) 12%, transparent); transform: translateY(-1px); }

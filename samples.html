@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Samples — Moonlight City Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Onest:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/colaboradores.css">
+</head>
+<body>
+
+<div class="noise" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    Moonlight City <em>Labs</em>
+  </a>
+  <nav class="site-nav">
+    <a href="index.html">Inicio</a>
+    <a href="lanzamientos.html">Lanzamientos</a>
+    <div class="nav-item">
+      <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">Plugins</button>
+      <div class="nav-dropdown">
+        <a href="plugins.html?tipo=generadores">Generadores</a>
+        <a href="plugins.html?tipo=efectos">Efectos</a>
+      </div>
+    </div>
+    <a href="samples.html" class="is-current">Samples</a>
+    <a href="artistas.html">Artistas</a>
+    <a href="aprende.html">Aprende</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main class="samples-page">
+
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <p class="eyebrow">Laboratorio de texturas</p>
+    <h1>Loops, one-shots<br>y texturas<br><span>propias</span></h1>
+    <p class="hero-copy">Sample packs construidos aquí mismo, más los de productores invitados — todo en un solo lugar, sin mezclarse con los plugins.</p>
+  </section>
+
+  <!-- ============================================================
+       PESTAÑAS — Resumen (todos los sample packs) / Colaboradores
+       (productores externos invitados), mismo patrón que Plugins → VST.
+       ============================================================ -->
+  <nav class="page-tabs" aria-label="Secciones de Samples">
+    <button class="page-tab is-active" data-tab="resumen" type="button">Resumen</button>
+    <button class="page-tab" data-tab="collab" type="button">Colaboradores</button>
+  </nav>
+
+  <div class="page-tab-panel" data-tab-panel="resumen">
+    <section class="free">
+      <div class="section-head">
+        <p class="eyebrow">Próximamente</p>
+        <h2>Sample packs</h2>
+        <p class="section-copy">Loops, one-shots y texturas propias, gratis y listos para arrastrar a tu DAW. Todavía en preparación.</p>
+      </div>
+      <div class="empty-state">
+        <p>Próximamente.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="page-tab-panel" data-tab-panel="collab" hidden>
+    <section class="collab-intro">
+      <div class="section-head">
+        <p class="eyebrow">Colabora con samples</p>
+        <h2>Tu sample pack, como invitado</h2>
+        <p class="section-copy">Si produces loops, one-shots o texturas y quieres que tu pack se distribuya aquí como colaborador externo, lo publicamos con tu nombre al frente.</p>
+      </div>
+      <div class="collab-how-grid">
+        <article class="collab-how-card">
+          <span class="collab-how-index mono">01</span>
+          <h3>Nos compartes tu material</h3>
+          <p>Loops, one-shots o texturas ya grabadas o diseñadas por ti, con tu propio estilo sonoro.</p>
+        </article>
+        <article class="collab-how-card">
+          <span class="collab-how-index mono">02</span>
+          <h3>Crédito visible</h3>
+          <p>Tu pack se publica con tu nombre al frente, como colaborador invitado.</p>
+        </article>
+        <article class="collab-how-card">
+          <span class="collab-how-index mono">03</span>
+          <h3>Se distribuye aquí</h3>
+          <p>Tu pack queda publicado en esta misma página, junto al resto de los samples de Moonlight City Labs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <p class="eyebrow">Roster</p>
+        <h2>Colaboradores</h2>
+        <p class="section-copy">Productores invitados con sample packs publicados aquí.</p>
+      </div>
+      <div class="empty-state">
+        <p>Próximamente — sé el primero en colaborar.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="join">
+      <div class="section-head">
+        <p class="eyebrow">Súmate</p>
+        <h2>¿Quieres colaborar?</h2>
+        <p class="section-copy">Si tienes loops, one-shots o texturas y quieres tu propio sample pack como colaborador invitado, escríbenos directo y platicamos.</p>
+      </div>
+      <a class="contact-email mono" href="mailto:mlight.cityteam@gmail.com">mlight.cityteam@gmail.com</a>
+    </section>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Moonlight City Labs</span>
+  <div class="footer-links" data-redes></div>
+</footer>
+
+<script src="datos/redes.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

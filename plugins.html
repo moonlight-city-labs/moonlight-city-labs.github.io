@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plugins — Moonlight City Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Onest:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/plugins.css">
+</head>
+<body>
+
+<div class="noise" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    Moonlight City <em>Labs</em>
+  </a>
+  <nav class="site-nav">
+    <a href="index.html">Inicio</a>
+    <a href="lanzamientos.html">Lanzamientos</a>
+    <div class="nav-item is-current">
+      <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">Plugins</button>
+      <div class="nav-dropdown">
+        <a href="plugins.html?tipo=generadores">Generadores</a>
+        <a href="plugins.html?tipo=efectos">Efectos</a>
+      </div>
+    </div>
+    <a href="samples.html">Samples</a>
+    <a href="artistas.html">Artistas</a>
+    <a href="aprende.html">Aprende</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <section>
+    <div class="section-head">
+      <p class="eyebrow">Plugins</p>
+      <h1>Explora los plugins</h1>
+      <p class="section-copy">Busca por nombre y filtra por tipo (generadores o efectos), artista, palabras clave o gratis. Toca la imagen de un plugin para ver su página.</p>
+    </div>
+    <div class="plug-tools">
+      <div class="plug-row">
+        <input class="plug-search" id="plug-q" type="search" placeholder="Buscar por nombre, artista o palabra clave" aria-label="Buscar plugins" autocomplete="off">
+        <div class="plug-seg" id="plug-type" role="group" aria-label="Tipo">
+          <button type="button" data-type="all" aria-pressed="true">Todos</button>
+          <button type="button" data-type="generador" aria-pressed="false">Generadores</button>
+          <button type="button" data-type="efecto" aria-pressed="false">Efectos</button>
+        </div>
+      </div>
+      <div class="plug-row">
+        <select class="plug-select" id="plug-artist" aria-label="Artista"><option value="">Todos los artistas</option></select>
+        <label class="plug-check"><input type="checkbox" id="plug-free"> Solo gratis</label>
+        <button class="plug-reset" id="plug-reset" type="button">Limpiar filtros</button>
+      </div>
+      <div class="plug-chips" id="plug-chips" aria-label="Palabras clave"></div>
+    </div>
+    <p class="plug-count mono" id="plug-count" aria-live="polite"></p>
+    <div class="plug-grid" id="plug-grid"></div>
+    <div class="plug-empty" id="plug-empty" hidden></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Moonlight City Labs</span>
+  <div class="footer-links" data-redes></div>
+</footer>
+
+<script src="datos/redes.js"></script>
+<script src="js/script.js"></script>
+<script src="datos/plugins.js"></script>
+<script src="datos/paletas.js"></script>
+<script src="js/tema.js"></script>
+<script src="js/plugins.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inertia Protocol - 04 · Próximamente — Moonlight City Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Onest:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/vst.css">
+<link rel="stylesheet" href="css/colaboradores.css">
+<link rel="stylesheet" href="css/prelanzamiento.css">
+<script src="datos/plugins.js"></script>
+<script src="datos/paletas.js"></script>
+<script src="js/tema.js"></script>
+<script>if (window.lzPaginaPlugin) lzPaginaPlugin("inpr-04");</script>
+</head>
+<body data-page="plugin">
+
+<div class="noise" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    Moonlight City <em>Labs</em>
+  </a>
+  <nav class="site-nav">
+    <a href="index.html">Inicio</a>
+    <a href="lanzamientos.html">Lanzamientos</a>
+    <div class="nav-item is-current">
+      <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">Plugins</button>
+      <div class="nav-dropdown">
+        <a href="plugins.html?tipo=generadores" class="is-current">Generadores</a>
+        <a href="plugins.html?tipo=efectos">Efectos</a>
+      </div>
+    </div>
+    <a href="samples.html">Samples</a>
+    <a href="artistas.html">Artistas</a>
+    <a href="aprende.html">Aprende</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main class="vst-page pre-plugin">
+
+  <!-- ============================================================
+       PLUGIN PRÓXIMAMENTE — se ve ANTES del lanzamiento del VST.
+       Sin descarga ni instalador: eso se publica el día del lanzamiento.
+       Datos (fecha, correo de beta): datos/prelanzamiento.js
+       ============================================================ -->
+  <section class="vst-hero">
+    <div class="vst-hero-bg" aria-hidden="true"></div>
+    <div class="vst-hero-fade" aria-hidden="true"></div>
+    <div class="vst-hero-copy">
+      <p class="eyebrow">Próximamente · VST3 / Standalone</p>
+      <h1>Inertia Protocol <span class="vst-dash">-</span> 04</h1>
+      <p class="vst-tagline">Sintetizador polifónico de cuatro capas.</p>
+      <p class="hero-copy">Cuatro osciladores independientes, filtro de voz resonante, delay y reverb propios, trance gate y una ruta de modulación completa (3 LFO + 4 macros) — todo dentro de una interfaz oscura, compacta y sin menús escondidos.</p>
+
+      <div class="countdown pre-countdown pre-countdown-left" id="pre-countdown">
+        <div class="countdown-unit"><span class="countdown-value mono" id="pre-days">00</span><span class="countdown-label">días</span></div>
+        <div class="countdown-unit"><span class="countdown-value mono" id="pre-hours">00</span><span class="countdown-label">hrs</span></div>
+        <div class="countdown-unit"><span class="countdown-value mono" id="pre-mins">00</span><span class="countdown-label">min</span></div>
+        <div class="countdown-unit"><span class="countdown-value mono" id="pre-secs">00</span><span class="countdown-label">seg</span></div>
+      </div>
+      <p class="pre-date-line mono" id="pre-date-line">Fecha por anunciar</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary vst-glow" href="#beta">Quiero ser beta tester</a>
+        <a class="btn btn-ghost" href="#capturas">Ver capturas</a>
+      </div>
+      <ul class="vst-badges">
+        <li>Windows 10/11 · 64-bit</li>
+        <li>VST3 + Standalone</li>
+        <li>&lt; 10 MB</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="vst-section">
+    <div class="section-head">
+      <p class="eyebrow">Qué trae</p>
+      <h2>Un sintetizador completo, a la vista</h2>
+      <p class="section-copy">Todo el motor de síntesis cabe en una sola ventana.</p>
+    </div>
+    <div class="vst-feature-grid">
+      <article class="vst-feature-card">
+        <p class="tag vst-tag">Osciladores</p>
+        <h3>4 capas, 5 formas de onda</h3>
+        <p>Sine, Saw, Square, Triangle y Noise por capa, con octava, afinación, volumen y paneo independientes.</p>
+      </article>
+      <article class="vst-feature-card">
+        <p class="tag vst-tag">Warp y Unison</p>
+        <h3>12 modos de fase, hasta 16 voces</h3>
+        <p>De timbres sutiles a muy agresivos, y un sonido ancho y grueso con detune por capa.</p>
+      </article>
+      <article class="vst-feature-card">
+        <p class="tag vst-tag vst-tag-cyan">Voice Filter</p>
+        <h3>SVF resonante</h3>
+        <p>Cutoff, Resonance y Drive sobre cada voz.</p>
+      </article>
+      <article class="vst-feature-card">
+        <p class="tag vst-tag">Mixer</p>
+        <h3>Las 4 capas lado a lado</h3>
+        <p>Volumen, paneo, warp y unison de cada capa en una vista, con vúmetros, Mute y Solo, y un EQ por capa con espectro en vivo.</p>
+      </article>
+      <article class="vst-feature-card">
+        <p class="tag vst-tag vst-tag-cyan">Presets y skins</p>
+        <h3>Listo para tocar</h3>
+        <p>Bancos de presets de fábrica con navegador, búsqueda y favoritos, y cinco skins para cambiarle la cara sin tocar el sonido.</p>
+      </article>
+      <article class="vst-feature-card">
+        <p class="tag vst-tag vst-tag-cyan">Modulación</p>
+        <h3>3 LFO + 4 Macros + Trance Gate</h3>
+        <p>Más de 30 perillas conectables por arrastre. El Trance Gate puede cortar el sonido principal, solo el Delay, solo la Reverb o ambos.</p>
+      </article>
+      <article class="vst-feature-card">
+        <p class="tag vst-tag vst-tag-cyan">Delay &amp; Reverb</p>
+        <h3>Espacio propio</h3>
+        <p>Eco sincronizado al tempo o libre, más reverb con tamaño y corte ajustables. Y Bass Mono para graves firmes.</p>
+      </article>
+      <article class="vst-feature-card">
+        <p class="tag vst-tag vst-tag-cyan">Polifonía</p>
+        <h3>32 voces, Poly / Mono / Legato</h3>
+        <p>Glide y sobremuestreo de hasta 8x para una señal más limpia.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="vst-section pre-demo-section" id="demo">
+    <div class="section-head">
+      <p class="eyebrow">Escúchalo</p>
+      <h2>Escucha lo que se puede hacer con INPR-04</h2>
+      <p class="section-copy">Un mix con melodías del álbum Healing de Alexderan, con sonidos creados con INPR-04: una muestra de lo que puedes lograr con el plugin.</p>
+    </div>
+    <div class="pre-demo" id="pre-demo">
+      <button class="pre-demo-btn" id="pre-demo-toggle" type="button" aria-label="Reproducir demo">
+        <svg class="i-play" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+      </button>
+      <div class="pre-demo-main">
+        <p class="pre-demo-title">Healing · mix de melodías <span class="mono">— creado con INPR-04</span></p>
+        <div class="pre-demo-line">
+          <span class="pre-demo-time mono" id="pre-demo-cur">0:00</span>
+          <input id="pre-demo-seek" class="pre-demo-seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Avance de la demo">
+          <span class="pre-demo-time mono" id="pre-demo-dur">--:--</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vst-section vst-gallery-section" id="capturas">
+    <div class="section-head">
+      <p class="eyebrow">Interfaz</p>
+      <h2>Así se ve</h2>
+      <p class="section-copy">Así luce la interfaz de INPR-04.</p>
+    </div>
+    <figure class="vst-gallery-hero">
+      <img src="assets/img/inpr04-shot-full.webp" alt="Interfaz completa de Inertia Protocol - 04, con los cuatro osciladores, filtro de voz, delay, reverb, LFOs, macros y trance gate visibles." loading="lazy">
+      <figcaption>La ventana completa — todo el motor de síntesis en una sola vista.</figcaption>
+    </figure>
+    <div class="vst-gallery-grid">
+      <figure class="vst-gallery-card">
+        <img src="assets/img/inpr04-shot-oscillator.webp" alt="Panel del oscilador OSC1 con generador de onda saw, envolvente ADSR, warp y unison." loading="lazy">
+        <figcaption>Oscilador — generador, envolvente, warp y unison</figcaption>
+      </figure>
+      <figure class="vst-gallery-card">
+        <img src="assets/img/inpr04-shot-filter.webp" alt="Panel del Voice Filter SVF y Glide / Voice Mode." loading="lazy">
+        <figcaption>Voice Filter &amp; Glide — cutoff, resonancia y modo de voz</figcaption>
+      </figure>
+      <figure class="vst-gallery-card">
+        <img src="assets/img/inpr04-shot-delay.webp" alt="Panel de Delay y Reverb." loading="lazy">
+        <figcaption>Delay &amp; Reverb — espacio y eco sincronizados</figcaption>
+      </figure>
+      <figure class="vst-gallery-card">
+        <img src="assets/img/inpr04-shot-gate.webp" alt="Panel de Trance Gate de INPR-04 con rate, depth, tension, y los selectores de velocidad y de qué corta." loading="lazy">
+        <figcaption>Trance Gate — rate, depth y tension</figcaption>
+      </figure>
+      <figure class="vst-gallery-card">
+        <img src="assets/img/inpr04-shot-gate-target.webp" alt="Menú GATE TO del Trance Gate de INPR-04 desplegado con las opciones MAIN, DLY, REV y D+R." loading="lazy">
+        <figcaption>Trance Gate — elige qué corta: todo el sonido, solo el Delay, solo la Reverb o ambos</figcaption>
+      </figure>
+      <figure class="vst-gallery-card">
+        <img src="assets/img/inpr04-shot-lfo.webp" alt="Panel de LFO2 con una forma de onda editable dibujada con puntos." loading="lazy">
+        <figcaption>LFO con forma editable — dibuja tu propio ciclo</figcaption>
+      </figure>
+      <figure class="vst-gallery-card">
+        <img src="assets/img/inpr04-shot-macros.webp" alt="Panel de las cuatro Macros, cada una con su punto de arrastre." loading="lazy">
+        <figcaption>Macros — cuatro perillas maestras</figcaption>
+      </figure>
+      <figure class="vst-gallery-card">
+        <img src="assets/img/inpr04-shot-fx.webp" alt="Panel FX and Output con Spread, Comp, Master, vúmetro y Bass Mono." loading="lazy">
+        <figcaption>FX &amp; Output — Spread, Comp y Bass Mono</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="vst-section pre-beta" id="beta">
+    <div class="section-head">
+      <p class="eyebrow">Antes que todos</p>
+      <h2>Sé de los primeros en probarlo</h2>
+      <p class="section-copy">Si produces música, puedes sumarte desde antes del lanzamiento y estar entre los primeros en probar Inertia Protocol - 04.</p>
+    </div>
+    <div class="collab-how-grid">
+      <article class="collab-how-card">
+        <span class="collab-how-index mono">01</span>
+        <h3>Sé beta tester</h3>
+        <p>Entra a la lista para probar la beta antes que nadie y avísanos si detectas cualquier detalle.</p>
+      </article>
+      <article class="collab-how-card">
+        <span class="collab-how-index mono">02</span>
+        <h3>Crea tu banco de presets</h3>
+        <p>Prepara tu propio banco de presets durante la beta y tenlo listo para distribuirlo desde el primer día del lanzamiento, con tu nombre al frente.</p>
+      </article>
+      <article class="collab-how-card">
+        <span class="collab-how-index mono">03</span>
+        <h3>Parte de la comunidad</h3>
+        <p>Tu nombre y tu banco quedan en esta página junto al resto de colaboradores, como parte de la comunidad.</p>
+      </article>
+    </div>
+    <div class="pre-beta-cta">
+      <a class="btn btn-primary vst-glow" id="pre-beta-mail" href="mailto:mlight.cityteam@gmail.com?subject=Beta%20de%20Inertia%20Protocol%20-%2004&amp;body=Hola%2C%20quiero%20ser%20beta%20tester.%0A%0ANombre%3A%0AMi%20DAW%3A%0A%C2%BFQuiero%20preparar%20un%20banco%20de%20presets%3F%20(s%C3%AD%2Fno)%3A%0AEnlace%20a%20mi%20m%C3%BAsica%20(opcional)%3A">Escribir para la beta</a>
+      <a class="contact-email mono" href="mailto:mlight.cityteam@gmail.com">mlight.cityteam@gmail.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Moonlight City Labs</span>
+  <div class="footer-links" data-redes></div>
+</footer>
+
+<script src="datos/redes.js"></script>
+<script src="js/script.js"></script>
+<script src="datos/lanzamientos.js"></script>
+<script src="datos/prelanzamiento.js"></script>
+<script src="js/prelanzamiento.js"></script>
+</body>
+</html>

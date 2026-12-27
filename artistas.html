@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Artistas — Moonlight City Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Onest:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/artistas.css">
+</head>
+<body>
+
+<div class="noise" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    Moonlight City <em>Labs</em>
+  </a>
+  <nav class="site-nav">
+    <a href="index.html">Inicio</a>
+    <a href="lanzamientos.html">Lanzamientos</a>
+    <div class="nav-item">
+      <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">Plugins</button>
+      <div class="nav-dropdown">
+        <a href="plugins.html?tipo=generadores">Generadores</a>
+        <a href="plugins.html?tipo=efectos">Efectos</a>
+      </div>
+    </div>
+    <a href="samples.html">Samples</a>
+    <a href="artistas.html" class="is-current">Artistas</a>
+    <a href="aprende.html">Aprende</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main class="artists-page">
+
+  <!-- ============================================================
+       HERO — a propósito sin mencionar cómo llegaron aquí; es una
+       vitrina, no una convocatoria
+       ============================================================ -->
+  <section class="hero artists-hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <p class="eyebrow">Comunidad</p>
+    <h1>Artistas que suman<br>su sonido a<br><span>este laboratorio</span></h1>
+    <p class="hero-copy">Productores que ya forman parte de Moonlight City Labs: bancos de presets, sample packs y más — cada colaboración tiene lugar aquí.</p>
+    <div class="hero-actions">
+      <a class="btn btn-ghost" href="#wall">Ver artistas</a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WALL — vitrina de artistas. Contenido real en datos/artistas.js
+       (arreglo ARTISTS) — edita ese arreglo para agregar o quitar
+       artistas sin tocar este archivo.
+       ============================================================ -->
+  <section class="artists-wall" id="wall">
+    <div class="artist-grid" id="artist-grid"></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Moonlight City Labs</span>
+  <div class="footer-links" data-redes></div>
+</footer>
+
+<script src="datos/redes.js"></script>
+<script src="js/script.js"></script>
+<script src="datos/artistas.js"></script>
+<script src="js/artistas.js"></script>
+</body>
+</html>

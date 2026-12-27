@@ -1,0 +1,27 @@
+/* =====================================================================
+   Moonlight City Labs — bloque "cómo funciona" de un programa de
+   colaboradores externos. Antes era el estilo exclusivo de la página
+   colaboradores.html (ya retirada: su roster de INPR-04 se anidó
+   dentro de vst.html → pestaña "Colaboradores", con las tarjetas de
+   banco de css/vst.css). Este archivo ahora solo trae los 3 pasos de
+   "cómo funciona", compartidos por esa pestaña y por Samples →
+   Colaboradores (css/style.css ya trae .empty-state para el roster
+   mientras no hay colaboradores reales de samples).
+   ===================================================================== */
+.collab-how-grid{
+  display: grid; gap: 22px;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+}
+.collab-how-card{
+  min-width: 0;
+  border: 1px solid var(--border); border-radius: 14px; background: var(--surface);
+  padding: 26px 22px; display: flex; flex-direction: column; gap: 10px;
+}
+.collab-how-index{
+  font-size: .8rem; color: var(--accent-text); letter-spacing: .08em;
+}
+.collab-how-card h3{ font-size: 1.1rem; }
+.collab-how-card p:not(.collab-how-index){ color: var(--fg-dim); font-size: .92rem; }
+
+/* ---------- intro de una pestaña "Colaboradores" (VST / Samples) ---------- */
+.collab-intro{ padding-top: 8px; }
